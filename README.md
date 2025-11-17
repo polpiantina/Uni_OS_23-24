@@ -1,1 +1,3 @@
-# Uni_OS_23-24
+# Chain reaction
+An Operating Systems project for our uni course
+
